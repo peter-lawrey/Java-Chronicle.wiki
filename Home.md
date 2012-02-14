@@ -1,6 +1,6 @@
 Welcome to the Java-Chronicle wiki!
 
-Discussions
+## Discussions
 
 http://vanillajava.blogspot.com/2012/02/ultra-low-latency-event-store.html
 
