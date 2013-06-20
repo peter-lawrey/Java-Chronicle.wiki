@@ -10,6 +10,8 @@ http://vanillajava.blogspot.co.uk/2012/02/how-much-difference-can-thread-affinit
 
 http://vanillajava.blogspot.co.uk/2012/02/ultra-low-latency-event-store.html
 
+http://java.dzone.com/articles/ultra-fast-reliable-messaging
+
 http://stackoverflow.com/questions/9810627/the-fastest-large-queue-mechanism-for-read-write/9811124#9811124
 
 ## Discussions
