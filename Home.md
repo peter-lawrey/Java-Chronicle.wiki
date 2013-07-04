@@ -22,6 +22,9 @@ http://stackoverflow.com/questions/9261316/memory-mapped-mappedbytebuffer-or-dir
 
 http://vanillajava.blogspot.com/2010/07/memory-is-cheaper-than-you-think.html
 
+## Related articles
+Related articles can be found on this [page](https://github.com/peter-lawrey/Java-Chronicle/wiki/Related-articles).
+
 ## Software used to Develop this package
 
  YourKit 11.x -  http://www.yourkit.com -  If you don't profile the performance of you application, you are just guess where the performance bottleneck are.
