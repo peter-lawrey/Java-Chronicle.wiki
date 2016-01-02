@@ -30,3 +30,9 @@ Related articles can be found on this [page](https://github.com/peter-lawrey/Jav
  YourKit 11.x -  http://www.yourkit.com -  If you don't profile the performance of you application, you are just guess where the performance bottleneck are.
 
  IntelliJ CE - http://www.jetbrains.com - My favourite IDE.
+
+## Java Training
+
+<a href="http://wisentechnologies.com/it-courses/java-training.aspx" title="Java Training in Chennai">Java Training  in Chennai</a>
+
+<a href="http://wisentechnologies.com/it-courses/java-training.aspx" title="Java Training Institutes in Chennai">Java Training  Institutes in Chennai</a>
